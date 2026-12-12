@@ -35,6 +35,9 @@ export function Footer() {
 
           <Flex direction="column" align={{ base: "flex-start", md: "flex-end" }} gap={2}>
             <HStack gap={5} wrap="wrap" fontSize="xs">
+              <Link href="/docs/" className="cairno-nav-link" style={{ fontSize: "0.75rem", fontWeight: 600 }}>
+                Docs
+              </Link>
               <Link href="/privacy/" className="cairno-nav-link" style={{ fontSize: "0.75rem", fontWeight: 600 }}>
                 Privacy Policy
               </Link>

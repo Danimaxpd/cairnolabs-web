@@ -183,11 +183,14 @@ export default function HomePage() {
                 >
                   Cairno Docs: Markdown, Mermaid &amp; OpenAPI
                 </Heading>
-                <Text color="var(--cairno-fg-secondary)" lineHeight="1.7">
+                <Text color="var(--cairno-fg-secondary)" lineHeight="1.7" mb={3}>
                   One lightweight macro for engineering RFCs, architecture diagrams, and API specs.
                   Live split-pane editing, Expand-macro safe rendering, dark-mode sync, and 1-click
                   SVG/PNG exports — without your intellectual property ever leaving Atlassian.
                 </Text>
+                <Link href="/docs/cairno-docs/" className="cairno-inline-link" style={{ fontSize: "0.875rem" }}>
+                  Read Cairno Docs setup &amp; user documentation →
+                </Link>
               </Box>
               <Badge
                 className="cairno-mono"

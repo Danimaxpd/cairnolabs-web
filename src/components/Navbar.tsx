@@ -10,6 +10,7 @@ import { useCairnoTheme } from "@/components/ThemeProvider";
 
 const NAV_ITEMS = [
   { href: "/#product", label: "Cairno Docs" },
+  { href: "/docs/", label: "Docs" },
   { href: "/#architecture", label: "Zero-Egress" },
   { href: "/#pricing", label: "Pricing" },
   { href: "/security/", label: "Security" },
