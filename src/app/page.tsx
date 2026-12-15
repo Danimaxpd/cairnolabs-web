@@ -26,13 +26,50 @@ import {
 import { Navbar } from "@/components/Navbar";
 import { DocsShowcase } from "@/components/DocsShowcase";
 import { Footer } from "@/components/Footer";
+import { CAIRNO_DOCS_MARKETPLACE_URL } from "@/lib/links";
 
-const MARKETPLACE_URL =
-  "https://marketplace.atlassian.com/search?query=Cairno%20Docs";
+const MARKETPLACE_URL = CAIRNO_DOCS_MARKETPLACE_URL;
+
+const SOFTWARE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: "Cairno Docs: Markdown, Mermaid & OpenAPI (Zero-Egress)",
+  applicationCategory: "DeveloperApplication",
+  operatingSystem: "Atlassian Confluence Cloud (Atlassian Forge)",
+  url: "https://cairnolabs.com/",
+  downloadUrl: CAIRNO_DOCS_MARKETPLACE_URL,
+  installUrl: CAIRNO_DOCS_MARKETPLACE_URL,
+  softwareHelp: "https://cairnolabs.com/docs/cairno-docs/",
+  description:
+    "Zero-egress Confluence Cloud macro for GitHub-Flavored Markdown, Mermaid diagrams, and read-only OpenAPI 3.x specs. Runs on Atlassian with live split-pane editor, native Dark Mode, Expand-macro recovery, and 1-click SVG/2x PNG exports.",
+  publisher: {
+    "@type": "Organization",
+    name: "Cairno Labs",
+    url: "https://cairnolabs.com",
+  },
+  offers: [
+    {
+      "@type": "Offer",
+      name: "Free tier (up to 10 users)",
+      price: "0",
+      priceCurrency: "USD",
+    },
+    {
+      "@type": "Offer",
+      name: "Standard Cloud (11-100 users, per user/month)",
+      price: "0.55",
+      priceCurrency: "USD",
+    },
+  ],
+};
 
 export default function HomePage() {
   return (
     <Box minH="100vh" bg="var(--cairno-bg-canvas)" color="var(--cairno-fg-primary)">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(SOFTWARE_JSON_LD) }}
+      />
       <Navbar />
 
       {/* HERO */}

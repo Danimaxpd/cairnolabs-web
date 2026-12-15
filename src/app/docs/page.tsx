@@ -13,9 +13,10 @@ import {
   Text,
   VStack,
 } from "@chakra-ui/react";
-import { ArrowRight, BookOpen, FileCode2, ShieldCheck } from "lucide-react";
+import { ArrowRight, BookOpen, ExternalLink, FileCode2, GitBranch, ShieldCheck } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { CAIRNO_DOCS_MARKETPLACE_URL } from "@/lib/links";
 
 export const metadata: Metadata = {
   title: "Product Documentation — Cairno Labs",
@@ -163,7 +164,7 @@ export default function DocsHubPage() {
                       ))}
                     </VStack>
 
-                    <Box pt={2} mt="auto">
+                    <HStack pt={2} mt="auto" gap={3} wrap="wrap">
                       <Link href={product.href} style={{ textDecoration: "none" }}>
                         <Button
                           size="md"
@@ -179,10 +180,77 @@ export default function DocsHubPage() {
                           </HStack>
                         </Button>
                       </Link>
-                    </Box>
+                      <a
+                        href={CAIRNO_DOCS_MARKETPLACE_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{ textDecoration: "none" }}
+                      >
+                        <Button
+                          size="md"
+                          variant="outline"
+                          borderRadius="10px"
+                          borderColor="var(--cairno-border-strong)"
+                          bg="var(--cairno-bg-canvas)"
+                          color="var(--cairno-fg-primary)"
+                          fontWeight="600"
+                          _hover={{ bg: "var(--cairno-bg-subtle)" }}
+                        >
+                          <HStack gap={2}>
+                            <Text>View on Marketplace</Text>
+                            <ExternalLink size={14} />
+                          </HStack>
+                        </Button>
+                      </a>
+                    </HStack>
                   </VStack>
                 </Box>
               ))}
+
+              <Box
+                p={{ base: 6, md: 7 }}
+                borderRadius="18px"
+                border="1px solid"
+                borderColor="var(--cairno-border)"
+                bg="var(--cairno-bg-surface)"
+                boxShadow="var(--cairno-shadow-card)"
+              >
+                <VStack align="stretch" gap={4} h="100%">
+                  <HStack gap={2} color="var(--cairno-ochre)">
+                    <GitBranch size={18} />
+                    <Text className="cairno-mono" fontSize="xs" fontWeight="700" textTransform="uppercase">
+                      Migration Guide · Connect EOS Jan 2027
+                    </Text>
+                  </HStack>
+                  <Heading as="h2" fontSize="xl" letterSpacing="-0.02em">
+                    Moving from Connect Markdown &amp; Mermaid Macros to Runs on Atlassian
+                  </Heading>
+                  <Text fontSize="sm" lineHeight="1.7" color="var(--cairno-fg-secondary)">
+                    A practical, zero-downtime checklist for Confluence Cloud admins replacing
+                    legacy Connect documentation macros with a zero-egress Forge alternative before
+                    Atlassian Connect End of Support (January 31, 2027).
+                  </Text>
+                  <Box pt={2} mt="auto">
+                    <Link href="/docs/connect-to-forge-migration/" style={{ textDecoration: "none" }}>
+                      <Button
+                        size="md"
+                        variant="outline"
+                        borderRadius="10px"
+                        borderColor="var(--cairno-border-strong)"
+                        bg="var(--cairno-bg-canvas)"
+                        color="var(--cairno-fg-primary)"
+                        fontWeight="600"
+                        _hover={{ bg: "var(--cairno-bg-subtle)" }}
+                      >
+                        <HStack gap={2}>
+                          <Text>Read Migration Guide</Text>
+                          <ArrowRight size={15} />
+                        </HStack>
+                      </Button>
+                    </Link>
+                  </Box>
+                </VStack>
+              </Box>
 
               <Box
                 p={{ base: 6, md: 7 }}

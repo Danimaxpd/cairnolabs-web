@@ -37,12 +37,21 @@ export const metadata: Metadata = {
     title: "Cairno Labs — Quiet, Zero-Egress B2B Software Studio",
     description:
       "Focused, zero-egress B2B software utilities built to last. First release: Cairno Docs for Confluence Cloud.",
+    images: [
+      {
+        url: "/og-cairno-docs.png",
+        width: 1120,
+        height: 548,
+        alt: "Cairno Docs: Zero-Egress Markdown, Mermaid & OpenAPI macro for Confluence Cloud",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Cairno Labs — Quiet, Zero-Egress B2B Software Studio",
     description:
       "Focused, zero-egress B2B software utilities built to last. First release: Cairno Docs for Confluence Cloud.",
+    images: ["/og-cairno-docs.png"],
   },
 };
 

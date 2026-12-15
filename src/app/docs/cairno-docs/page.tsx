@@ -14,11 +14,13 @@ import {
   VStack,
 } from "@chakra-ui/react";
 import {
+  ArrowRight,
   BookOpen,
   Check,
   Code2,
   Database,
   Download,
+  ExternalLink,
   FileCode2,
   GitBranch,
   HelpCircle,
@@ -32,6 +34,7 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { CAIRNO_DOCS_MARKETPLACE_URL } from "@/lib/links";
 
 export const metadata: Metadata = {
   title: "Cairno Docs Documentation — Setup, Use Cases & Guide | Cairno Labs",
@@ -214,6 +217,47 @@ export default function CairnoDocsDocumentationPage() {
               <Text className="cairno-mono" fontSize="xs" color="var(--cairno-fg-muted)">
                 Last updated: December 2026 · App Key: com.cairnolabs.confluence.cairno-docs
               </Text>
+
+              <HStack gap={3} pt={2} wrap="wrap">
+                <a
+                  href={CAIRNO_DOCS_MARKETPLACE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ textDecoration: "none" }}
+                >
+                  <Button
+                    size="md"
+                    borderRadius="10px"
+                    bg="var(--cairno-accent)"
+                    color="var(--cairno-accent-fg)"
+                    fontWeight="600"
+                    _hover={{ bg: "var(--cairno-accent-hover)" }}
+                  >
+                    <HStack gap={2}>
+                      <Text>Install on Atlassian Marketplace</Text>
+                      <ExternalLink size={15} />
+                    </HStack>
+                  </Button>
+                </a>
+
+                <Link href="/docs/connect-to-forge-migration/" style={{ textDecoration: "none" }}>
+                  <Button
+                    size="md"
+                    variant="outline"
+                    borderRadius="10px"
+                    borderColor="var(--cairno-border-strong)"
+                    bg="var(--cairno-bg-surface)"
+                    color="var(--cairno-fg-primary)"
+                    fontWeight="600"
+                    _hover={{ bg: "var(--cairno-bg-subtle)" }}
+                  >
+                    <HStack gap={2}>
+                      <Text>Connect → Forge Migration Guide</Text>
+                      <ArrowRight size={15} />
+                    </HStack>
+                  </Button>
+                </Link>
+              </HStack>
             </VStack>
           </Container>
         </Box>
@@ -430,7 +474,7 @@ export default function CairnoDocsDocumentationPage() {
                       {
                         step: "1",
                         title: "Open Atlassian Marketplace inside Confluence",
-                        desc: "In your Confluence Cloud top navigation bar, select Apps → Find new apps (or browse directly to the Cairno Docs listing on Atlassian Marketplace).",
+                        desc: "In your Confluence Cloud top navigation bar, select Apps → Find new apps, or open the Cairno Docs Marketplace listing directly via the link below.",
                       },
                       {
                         step: "2",
@@ -485,6 +529,17 @@ export default function CairnoDocsDocumentationPage() {
                       </HStack>
                     ))}
                   </VStack>
+                  <Box pt={4}>
+                    <a
+                      href={CAIRNO_DOCS_MARKETPLACE_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="cairno-inline-link"
+                      style={{ fontSize: "0.875rem", fontWeight: 600 }}
+                    >
+                      Open Cairno Docs on Atlassian Marketplace →
+                    </a>
+                  </Box>
                 </Box>
               </SectionCard>
 
