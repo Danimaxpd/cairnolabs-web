@@ -18,10 +18,12 @@ import { Footer } from "@/components/Footer";
 import { CAIRNO_DOCS_MARKETPLACE_URL } from "@/lib/links";
 
 export const metadata: Metadata = {
-  title:
-    "OpenAPI & Swagger Docs in Confluence Cloud Without External Servers (Zero-Egress) | Cairno Labs",
+  title: "OpenAPI & Swagger in Confluence (Zero-Egress) | Cairno Labs",
   description:
-    "A 2-minute guide to documenting OpenAPI 3.x / Swagger APIs inside Confluence Cloud using a read-only Runs on Atlassian Forge macro with zero external data egress.",
+    "Document OpenAPI 3.x and Swagger specs inside Confluence Cloud without external servers. Read-only Runs on Atlassian Forge rendering.",
+  alternates: {
+    canonical: "/docs/openapi-confluence-guide/",
+  },
   openGraph: {
     title: "OpenAPI & Swagger Docs in Confluence Cloud (Zero-Egress)",
     description:

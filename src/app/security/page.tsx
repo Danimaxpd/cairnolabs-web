@@ -6,6 +6,9 @@ import { LegalShell } from "@/components/LegalShell";
 export const metadata: Metadata = {
   title: "Security & Zero-Egress Architecture — Cairno Labs",
   description: "Security posture and Runs on Atlassian Zero-Egress architecture for Cairno Labs apps.",
+  alternates: {
+    canonical: "/security/",
+  },
 };
 
 export default function SecurityPage() {

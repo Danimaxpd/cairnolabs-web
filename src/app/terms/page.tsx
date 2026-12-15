@@ -6,6 +6,9 @@ import { LegalShell } from "@/components/LegalShell";
 export const metadata: Metadata = {
   title: "Terms of Service — Cairno Labs",
   description: "End-User License Agreement and Terms of Service for Cairno Labs software.",
+  alternates: {
+    canonical: "/terms/",
+  },
 };
 
 export default function TermsPage() {

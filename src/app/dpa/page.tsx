@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: "Data Processing Addendum (DPA) — Cairno Labs",
   description:
     "GDPR Data Processing Addendum for Cairno Labs Atlassian Forge Zero-Egress applications.",
+  alternates: {
+    canonical: "/dpa/",
+  },
 };
 
 export default function DpaPage() {

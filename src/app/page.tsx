@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import React from "react";
 import Link from "next/link";
 import {
@@ -27,6 +28,12 @@ import { Navbar } from "@/components/Navbar";
 import { DocsShowcase } from "@/components/DocsShowcase";
 import { Footer } from "@/components/Footer";
 import { CAIRNO_DOCS_MARKETPLACE_URL } from "@/lib/links";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
 
 const MARKETPLACE_URL = CAIRNO_DOCS_MARKETPLACE_URL;
 

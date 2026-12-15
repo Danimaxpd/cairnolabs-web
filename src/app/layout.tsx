@@ -25,7 +25,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "Cairno Labs — Quiet, Zero-Egress B2B Software Studio",
   description:
-    "Focused, zero-egress B2B software utilities built to last. First release: Cairno Docs for Confluence Cloud (Markdown, Mermaid diagrams, and OpenAPI/Swagger on Atlassian Forge).",
+    "Zero-egress B2B software built to last. Flagship app: Cairno Docs for Confluence Cloud — Markdown, Mermaid & OpenAPI on Atlassian Forge.",
   icons: {
     icon: "/favicon.svg",
   },

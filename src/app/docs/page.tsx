@@ -19,9 +19,12 @@ import { Footer } from "@/components/Footer";
 import { CAIRNO_DOCS_MARKETPLACE_URL } from "@/lib/links";
 
 export const metadata: Metadata = {
-  title: "Product Documentation — Cairno Labs",
+  title: "Documentation & Guides — Cairno Labs",
   description:
-    "Product-specific setup guides, use cases, architecture references, and troubleshooting for Cairno Labs apps.",
+    "Setup guides, Confluence Forge migration checklists, Mermaid and OpenAPI tips, and security references for Cairno Labs apps.",
+  alternates: {
+    canonical: "/docs/",
+  },
 };
 
 const PRODUCTS = [

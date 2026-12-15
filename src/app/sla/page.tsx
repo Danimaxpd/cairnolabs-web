@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "Service Level Agreement (SLA) — Cairno Labs",
   description:
     "Support response times, availability posture, and Service Level Agreement for Cairno Labs Atlassian Marketplace apps.",
+  alternates: {
+    canonical: "/sla/",
+  },
 };
 
 export default function SlaPage() {

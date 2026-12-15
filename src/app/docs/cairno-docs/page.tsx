@@ -37,9 +37,12 @@ import { Footer } from "@/components/Footer";
 import { CAIRNO_DOCS_MARKETPLACE_URL } from "@/lib/links";
 
 export const metadata: Metadata = {
-  title: "Cairno Docs Documentation — Setup, Use Cases & Guide | Cairno Labs",
+  title: "Cairno Docs Guide — Setup, Formats & Security | Cairno Labs",
   description:
-    "Complete setup guide, engineering use cases, quick start instructions, storage limits, and troubleshooting for Cairno Docs: Markdown, Mermaid & OpenAPI on Confluence Cloud.",
+    "Complete setup guide, Markdown, Mermaid, and OpenAPI usage, storage limits, and troubleshooting for Cairno Docs on Confluence Cloud.",
+  alternates: {
+    canonical: "/docs/cairno-docs/",
+  },
 };
 
 const TOC_ITEMS = [

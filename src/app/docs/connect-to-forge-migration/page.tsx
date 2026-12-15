@@ -27,15 +27,16 @@ import { Footer } from "@/components/Footer";
 import { CAIRNO_DOCS_MARKETPLACE_URL } from "@/lib/links";
 
 export const metadata: Metadata = {
-  title:
-    "Migrating Confluence Markdown, Mermaid & OpenAPI Macros from Connect to Forge (Runs on Atlassian) | Cairno Labs",
+  title: "Connect to Forge Migration Guide for Confluence | Cairno Labs",
   description:
-    "Step-by-step, zero-downtime migration guide for Confluence Cloud admins moving away from legacy Connect Markdown, Mermaid, and Swagger macros to Runs on Atlassian (Forge Zero-Egress) before January 2027.",
+    "Zero-downtime checklist for Confluence admins replacing legacy Connect Markdown, Mermaid & OpenAPI macros before January 2027.",
+  alternates: {
+    canonical: "/docs/connect-to-forge-migration/",
+  },
   openGraph: {
-    title:
-      "Migrating Confluence Markdown, Mermaid & OpenAPI Macros from Connect to Forge",
+    title: "Connect to Forge Migration Guide for Confluence",
     description:
-      "Practical checklist for Confluence Cloud admins transitioning to Runs on Atlassian zero-egress documentation macros ahead of Atlassian Connect End of Support.",
+      "Zero-downtime checklist for Confluence admins moving to Runs on Atlassian documentation macros before January 2027.",
     url: "https://cairnolabs.com/docs/connect-to-forge-migration/",
     images: ["/og-cairno-docs.png"],
   },

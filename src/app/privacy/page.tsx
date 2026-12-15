@@ -6,6 +6,9 @@ import { LegalShell } from "@/components/LegalShell";
 export const metadata: Metadata = {
   title: "Privacy Policy — Cairno Labs",
   description: "Cairno Labs privacy policy covering cairnolabs.com and Runs on Atlassian Forge apps.",
+  alternates: {
+    canonical: "/privacy/",
+  },
 };
 
 export default function PrivacyPage() {

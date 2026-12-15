@@ -18,12 +18,14 @@ import { Footer } from "@/components/Footer";
 import { CAIRNO_DOCS_MARKETPLACE_URL } from "@/lib/links";
 
 export const metadata: Metadata = {
-  title:
-    "Mermaid Diagrams in Confluence Cloud: Dark Mode, Expand Macros & Crisp Exports | Cairno Labs",
+  title: "Mermaid in Confluence: Dark Mode & Expand Fix | Cairno Labs",
   description:
-    "A 2-minute guide to keeping Mermaid diagrams readable in Confluence Cloud: fix collapsed Expand macros, broken Dark Mode colors, and blurry PDF exports with zero external servers.",
+    "Fix collapsed Expand macros, broken Dark Mode colors, and blurry PDF exports for Mermaid diagrams in Confluence Cloud with zero external servers.",
+  alternates: {
+    canonical: "/docs/mermaid-confluence-guide/",
+  },
   openGraph: {
-    title: "Mermaid Diagrams in Confluence Cloud: Dark Mode, Expand & Exports",
+    title: "Mermaid in Confluence: Dark Mode, Expand & Crisp Exports",
     description:
       "Fix the 3 most common Mermaid pain points in Confluence Cloud using a Runs on Atlassian zero-egress Forge macro.",
     url: "https://cairnolabs.com/docs/mermaid-confluence-guide/",
