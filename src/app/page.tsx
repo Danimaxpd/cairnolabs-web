@@ -119,15 +119,21 @@ export default function HomePage() {
               color="var(--cairno-fg-secondary)"
               maxW="660px"
             >
-              Cairno Labs builds focused B2B utilities for modern cloud platforms — starting with{" "}
+              Keep team docs, architecture diagrams, and API references inside Confluence with{" "}
               <Box as="strong" color="var(--cairno-fg-primary)">
-                Cairno Docs for Confluence
+                Cairno Docs
               </Box>
-              . No external vendor servers, no bloated suites, and no surprise enterprise markups.
+              . Runs 100% inside Atlassian — no external vendor servers, no bloated suites, and no
+              IT security roadblocks.
             </Text>
 
             <HStack gap={3} pt={2} wrap="wrap">
-              <a href="#product" style={{ textDecoration: "none" }}>
+              <a
+                href={MARKETPLACE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ textDecoration: "none" }}
+              >
                 <Button
                   size="lg"
                   borderRadius="12px"
@@ -138,13 +144,13 @@ export default function HomePage() {
                   _hover={{ bg: "var(--cairno-accent-hover)" }}
                 >
                   <HStack gap={2}>
-                    <Text>Explore Cairno Docs</Text>
-                    <ArrowRight size={17} />
+                    <Text>Install Free on Marketplace</Text>
+                    <ExternalLink size={16} />
                   </HStack>
                 </Button>
               </a>
 
-              <Link href="/security/" style={{ textDecoration: "none" }}>
+              <a href="#product" style={{ textDecoration: "none" }}>
                 <Button
                   size="lg"
                   variant="outline"
@@ -156,9 +162,12 @@ export default function HomePage() {
                   fontWeight="600"
                   _hover={{ bg: "var(--cairno-bg-subtle)" }}
                 >
-                  Zero-Egress Architecture
+                  <HStack gap={2}>
+                    <Text>See Live Preview</Text>
+                    <ArrowRight size={16} />
+                  </HStack>
                 </Button>
-              </Link>
+              </a>
             </HStack>
 
             <Grid
@@ -167,9 +176,9 @@ export default function HomePage() {
               pt={4}
             >
               {[
-                ["100%", "Client-side rendering"],
-                ["$0", "External data egress"],
-                ["Free ≤ 10", "Users on Confluence Cloud"],
+                ["Runs on Atlassian", "Verified Forge badge"],
+                ["Zero External Servers", "Data never leaves Confluence"],
+                ["Free ≤ 10 Users", "$0.55/user/mo for larger teams"],
               ].map(([metric, label]) => (
                 <Box key={label}>
                   <Text
@@ -225,9 +234,14 @@ export default function HomePage() {
                   Live split-pane editing, Expand-macro safe rendering, dark-mode sync, and 1-click
                   SVG/PNG exports — without your intellectual property ever leaving Atlassian.
                 </Text>
-                <Link href="/docs/cairno-docs/" className="cairno-inline-link" style={{ fontSize: "0.875rem" }}>
-                  Read Cairno Docs setup &amp; user documentation →
-                </Link>
+                <HStack gap={5} wrap="wrap" fontSize="sm">
+                  <Link href="/docs/cairno-docs/" className="cairno-inline-link">
+                    Setup &amp; user documentation →
+                  </Link>
+                  <Link href="/docs/connect-to-forge-migration/" className="cairno-inline-link">
+                    Migrating from Connect before Jan 2027? →
+                  </Link>
+                </HStack>
               </Box>
               <Badge
                 className="cairno-mono"

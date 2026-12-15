@@ -219,36 +219,62 @@ export default function DocsHubPage() {
                   <HStack gap={2} color="var(--cairno-ochre)">
                     <GitBranch size={18} />
                     <Text className="cairno-mono" fontSize="xs" fontWeight="700" textTransform="uppercase">
-                      Migration Guide · Connect EOS Jan 2027
+                      Quick Guides · 2–3 Min Reads
                     </Text>
                   </HStack>
                   <Heading as="h2" fontSize="xl" letterSpacing="-0.02em">
-                    Moving from Connect Markdown &amp; Mermaid Macros to Runs on Atlassian
+                    Practical Guides for Admins &amp; Teams
                   </Heading>
-                  <Text fontSize="sm" lineHeight="1.7" color="var(--cairno-fg-secondary)">
-                    A practical, zero-downtime checklist for Confluence Cloud admins replacing
-                    legacy Connect documentation macros with a zero-egress Forge alternative before
-                    Atlassian Connect End of Support (January 31, 2027).
+                  <Text fontSize="sm" lineHeight="1.65" color="var(--cairno-fg-secondary)">
+                    Short, plain-English guides covering the three most common Confluence
+                    documentation pain points:
                   </Text>
-                  <Box pt={2} mt="auto">
-                    <Link href="/docs/connect-to-forge-migration/" style={{ textDecoration: "none" }}>
-                      <Button
-                        size="md"
-                        variant="outline"
-                        borderRadius="10px"
-                        borderColor="var(--cairno-border-strong)"
-                        bg="var(--cairno-bg-canvas)"
-                        color="var(--cairno-fg-primary)"
-                        fontWeight="600"
-                        _hover={{ bg: "var(--cairno-bg-subtle)" }}
+                  <VStack align="stretch" gap={2.5} pt={1}>
+                    {[
+                      {
+                        href: "/docs/connect-to-forge-migration/",
+                        title: "Connect → Forge Migration Checklist (Before Jan 2027)",
+                        desc: "Zero-downtime path off legacy Connect Markdown & Mermaid apps.",
+                      },
+                      {
+                        href: "/docs/mermaid-confluence-guide/",
+                        title: "Mermaid in Confluence: Dark Mode, Expand & Crisp Exports",
+                        desc: "Fix collapsed Expand diagrams, dark themes, and blurry PDF exports.",
+                      },
+                      {
+                        href: "/docs/openapi-confluence-guide/",
+                        title: "OpenAPI & Swagger in Confluence Without External Servers",
+                        desc: "Share read-only API specs that pass security review cleanly.",
+                      },
+                    ].map((guide) => (
+                      <Link
+                        key={guide.href}
+                        href={guide.href}
+                        style={{ textDecoration: "none" }}
                       >
-                        <HStack gap={2}>
-                          <Text>Read Migration Guide</Text>
-                          <ArrowRight size={15} />
-                        </HStack>
-                      </Button>
-                    </Link>
-                  </Box>
+                        <Box
+                          p={3.5}
+                          borderRadius="12px"
+                          border="1px solid"
+                          borderColor="var(--cairno-border)"
+                          bg="var(--cairno-bg-subtle)"
+                          _hover={{ borderColor: "var(--cairno-accent)" }}
+                        >
+                          <HStack justify="space-between" gap={2} mb={0.5}>
+                            <Text fontSize="sm" fontWeight="700" color="var(--cairno-fg-primary)">
+                              {guide.title}
+                            </Text>
+                            <Box color="var(--cairno-accent)" flexShrink={0}>
+                              <ArrowRight size={14} />
+                            </Box>
+                          </HStack>
+                          <Text fontSize="xs" color="var(--cairno-fg-secondary)">
+                            {guide.desc}
+                          </Text>
+                        </Box>
+                      </Link>
+                    ))}
+                  </VStack>
                 </VStack>
               </Box>
 

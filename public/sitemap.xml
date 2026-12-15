@@ -25,6 +25,18 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://cairnolabs.com/docs/mermaid-confluence-guide/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://cairnolabs.com/docs/openapi-confluence-guide/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://cairnolabs.com/security/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
